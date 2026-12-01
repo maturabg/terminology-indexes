@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-11-30T02:13:25+00:00",
-  "release_tag": "index-20261130",
-  "index_sha256": "71c8cfb4a2060ef890caf1c03d1913f4c132ebd368334d04bd5985a2860655a7",
+  "built_at": "2026-12-01T09:36:28+00:00",
+  "release_tag": "index-20261201",
+  "index_sha256": "6f62b15d5afb9f345682626efebee93f319c25a8c967f818b9960699a6b86634",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-11-30T02:13:04+00:00",
+      "checked_at": "2026-12-01T09:36:04+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -141,12 +141,12 @@
       "outcome": "not_due"
     },
     "rfc_editor": {
-      "snapshot_version": "RFC10097+a76721582dc4",
-      "fetched_at": "2026-11-30T02:13:07+00:00",
-      "raw_sha256": "a76721582dc44cc1c30d8d9ff5d578aa3196762ebea12a9eb3f974522d7e44a4",
-      "row_count": 9871,
+      "snapshot_version": "RFC10102+b0edfc7dbf30",
+      "fetched_at": "2026-12-01T09:36:06+00:00",
+      "raw_sha256": "b0edfc7dbf30ff89f74a0d58c1753f22e52c0b30b802016fcf073f458d8761ab",
+      "row_count": 9876,
       "license": "open",
-      "checked_at": "2026-11-30T02:13:06+00:00",
+      "checked_at": "2026-12-01T09:36:04+00:00",
       "outcome": "built"
     },
     "unicode_glossary": {
@@ -159,12 +159,12 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-11-30+2a7bfe46d60b",
-      "fetched_at": "2026-11-30T02:13:07+00:00",
-      "raw_sha256": "4fff95b9b21c0fa40e9716080adebbb29ad4a936d54d5a18ec17573ea5885881",
+      "snapshot_version": "2026-12-01+f9102bd52f7e",
+      "fetched_at": "2026-12-01T09:36:07+00:00",
+      "raw_sha256": "5b7305fc76794761d6836fdcfcdc20fd114740ec845cd3273e3112341fdf2732",
       "row_count": 8376,
       "license": "cc_by",
-      "checked_at": "2026-11-30T02:13:03+00:00",
+      "checked_at": "2026-12-01T09:36:03+00:00",
       "outcome": "built"
     },
     "wiktionary": {

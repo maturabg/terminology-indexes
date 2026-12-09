@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-12-08T06:54:35+00:00",
-  "release_tag": "index-20261208",
-  "index_sha256": "fcb093ee14f6d55bb36ffa680bc73e00d7b364d58f9cc397572f8957efd2ea95",
+  "built_at": "2026-12-09T05:04:58+00:00",
+  "release_tag": "index-20261209",
+  "index_sha256": "f9bcc694eb1a6b609b3d390cc7e505ed3f8dca1b753ca17e6682f734baab8ac8",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-12-08T06:54:17+00:00",
+      "checked_at": "2026-12-09T05:04:35+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -141,13 +141,13 @@
       "outcome": "not_due"
     },
     "rfc_editor": {
-      "snapshot_version": "RFC10102+89d6226763ae",
-      "fetched_at": "2026-12-04T10:26:37+00:00",
-      "raw_sha256": "89d6226763aef98f720a650b3b107d657e28828a2bb2d40c473317a916f213ce",
+      "snapshot_version": "RFC10102+20a1d39f385b",
+      "fetched_at": "2026-12-09T05:04:35+00:00",
+      "raw_sha256": "20a1d39f385b79cfc9652e1e6b13c048ec7bd9bdeade08c9b669d58e2b703cb7",
       "row_count": 9878,
       "license": "open",
-      "checked_at": "2026-12-08T06:54:19+00:00",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-09T05:04:33+00:00",
+      "outcome": "built"
     },
     "unicode_glossary": {
       "snapshot_version": "42a7c5ee230a",
@@ -159,12 +159,12 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-12-08+e937188cd214",
-      "fetched_at": "2026-12-08T06:54:21+00:00",
-      "raw_sha256": "8cbafb94cb31b2f97dcc5a0236ecc04f18aae990b74e1cca3c34109d30f0e5c6",
-      "row_count": 8381,
+      "snapshot_version": "2026-12-09+866374e5b217",
+      "fetched_at": "2026-12-09T05:04:36+00:00",
+      "raw_sha256": "0681e23aa7f18ca62f1c80da254b8f301e3c64bc50084c912460aafc44fa8bab",
+      "row_count": 8382,
       "license": "cc_by",
-      "checked_at": "2026-12-08T06:54:16+00:00",
+      "checked_at": "2026-12-09T05:04:32+00:00",
       "outcome": "built"
     },
     "wiktionary": {

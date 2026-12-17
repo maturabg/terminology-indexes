@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-12-16T09:21:35+00:00",
-  "release_tag": "index-20261216",
-  "index_sha256": "bbd26b3df782fd07a59cb9530ca4ed7b9b5234a9f41440837a28af73ec85d61e",
+  "built_at": "2026-12-17T01:37:57+00:00",
+  "release_tag": "index-20261217",
+  "index_sha256": "04a6d7bac317b0d2e8914c7d28d39de9959b6e2087d24e5e9009f96c2b9cb846",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -11,17 +11,17 @@
       "raw_sha256": "6fc287191e8fc8ad99f1626623235b24f6aa95510bfa94b177464552f3f8efaa",
       "row_count": 80,
       "license": "cc_by",
-      "checked_at": "2026-12-10T09:02:27+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:34+00:00",
+      "outcome": "unchanged"
     },
     "ecma262": {
-      "snapshot_version": "2.2.3260+47f4f7a1f160",
-      "fetched_at": "2026-11-20T01:54:15+00:00",
-      "raw_sha256": "47f4f7a1f160cc32f1b15639ba4d4b9ad18d5f141db84e6ff617addfa3fc9c48",
+      "snapshot_version": "2.2.3266+7f6ea0fd6c9e",
+      "fetched_at": "2026-12-17T01:37:28+00:00",
+      "raw_sha256": "7f6ea0fd6c9e96db8580ec9bdd6509b12c81819f0ef97f7d6128646c10a18399",
       "row_count": 2725,
       "license": "open",
-      "checked_at": "2026-12-10T09:02:28+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:28+00:00",
+      "outcome": "built"
     },
     "etymonline": {
       "snapshot_version": "36e5709995d9",
@@ -69,22 +69,22 @@
       "outcome": "not_due"
     },
     "mdn": {
-      "snapshot_version": "2026-12-09+1d69b6468020",
-      "fetched_at": "2026-12-10T09:02:30+00:00",
-      "raw_sha256": "b65d2dff8d9d180d9c6d36937ac6660acc6ed1c4037b14a11d139fe0bdb2a245",
+      "snapshot_version": "2026-12-16+5594ad425195",
+      "fetched_at": "2026-12-17T01:37:32+00:00",
+      "raw_sha256": "50783c76a9737a3ba2cf6c56cc233e5ea19b2d9d1b9e0170ef711fb74908964b",
       "row_count": 635,
       "license": "cc_by_sa",
-      "checked_at": "2026-12-10T09:02:28+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:29+00:00",
+      "outcome": "built"
     },
     "mitre_cwe": {
-      "snapshot_version": "5.0+47165a9593de",
-      "fetched_at": "2026-11-06T01:08:33+00:00",
-      "raw_sha256": "47165a9593def89c69b9ef50c34d99ac68db55df8373613e85e9cc9ceecefb1d",
-      "row_count": 1477,
+      "snapshot_version": "5.1+80a5cc6afa1a",
+      "fetched_at": "2026-12-17T01:37:29+00:00",
+      "raw_sha256": "80a5cc6afa1a8921a914cd7a36b46cdea8581f56ee634a948b20e9fa7ee84d8e",
+      "row_count": 1479,
       "license": "open",
-      "checked_at": "2026-12-10T09:02:27+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:28+00:00",
+      "outcome": "built"
     },
     "nist_csrc": {
       "snapshot_version": "2026-11-03+bc2a9dc2eb32",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-12-16T09:21:11+00:00",
+      "checked_at": "2026-12-17T01:37:30+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -105,13 +105,13 @@
       "outcome": "not_due"
     },
     "owasp_cheatsheets": {
-      "snapshot_version": "2026-12-10+d2c42cf6e5f9",
-      "fetched_at": "2026-12-10T09:02:31+00:00",
-      "raw_sha256": "029576f8b1fe2e7b21167c5278a29db009d65864edd70f97302180d2a4f2ad08",
-      "row_count": 815,
+      "snapshot_version": "2026-12-15+b21ad045cb12",
+      "fetched_at": "2026-12-17T01:37:29+00:00",
+      "raw_sha256": "900b94853c0e692222f779471a715f2be6bfdb8a1006bd44ace015a2d5a4871d",
+      "row_count": 816,
       "license": "cc_by_sa",
-      "checked_at": "2026-12-10T09:02:29+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:28+00:00",
+      "outcome": "built"
     },
     "owasp_genai": {
       "snapshot_version": "2026-10-12+4d4eca624678",
@@ -119,8 +119,8 @@
       "raw_sha256": "4d4eca624678fd0313ef8adcc40daaa863297a58adbc3ffb241b5d45da137e6c",
       "row_count": 61,
       "license": "cc_by_sa",
-      "checked_at": "2026-12-10T09:02:32+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:27+00:00",
+      "outcome": "unchanged"
     },
     "postgresql_glossary": {
       "snapshot_version": "dbcc3c557784",
@@ -132,22 +132,22 @@
       "outcome": "not_due"
     },
     "python_glossary": {
-      "snapshot_version": "3.14+2cac5fd0e8a7",
-      "fetched_at": "2026-12-10T09:02:27+00:00",
-      "raw_sha256": "2cac5fd0e8a7fd2c4e9062565ec19c29e8c82849c14587765e1494d85dde73d3",
+      "snapshot_version": "3.14+7f871957ab49",
+      "fetched_at": "2026-12-17T01:37:29+00:00",
+      "raw_sha256": "7f871957ab49f5c473f993f990e826753cffa5c8a3497857eb07e0c0717fa6e5",
       "row_count": 180,
       "license": "open",
-      "checked_at": "2026-12-10T09:02:27+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-17T01:37:28+00:00",
+      "outcome": "built"
     },
     "rfc_editor": {
-      "snapshot_version": "RFC10107+d0c01385e6e0",
-      "fetched_at": "2026-12-15T15:07:56+00:00",
-      "raw_sha256": "d0c01385e6e05c19a412b4540e478347b523ddb8461aedc593d2253d5b090ab5",
-      "row_count": 9880,
+      "snapshot_version": "RFC10107+f84703b25c29",
+      "fetched_at": "2026-12-17T01:37:35+00:00",
+      "raw_sha256": "f84703b25c29a577216aa569bc07b1722d224fbc5fad2cd0f94005000d1caabb",
+      "row_count": 9884,
       "license": "open",
-      "checked_at": "2026-12-16T09:21:11+00:00",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-17T01:37:33+00:00",
+      "outcome": "built"
     },
     "unicode_glossary": {
       "snapshot_version": "42a7c5ee230a",
@@ -159,12 +159,12 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-12-16+9ef2c80cb68e",
-      "fetched_at": "2026-12-16T09:21:17+00:00",
-      "raw_sha256": "c670bf41ad67f3b1d7adf0da3d5fd6c2e8edf0a724adbc0e284302a798927186",
-      "row_count": 8404,
+      "snapshot_version": "2026-12-17+5f0087c9083f",
+      "fetched_at": "2026-12-17T01:37:35+00:00",
+      "raw_sha256": "a0f8172b04d5fbb2fb647d8a6cd20bfdf21f3be3496bfe71ba9b99af6cebaada",
+      "row_count": 8418,
       "license": "cc_by",
-      "checked_at": "2026-12-16T09:21:11+00:00",
+      "checked_at": "2026-12-17T01:37:30+00:00",
       "outcome": "built"
     },
     "wiktionary": {

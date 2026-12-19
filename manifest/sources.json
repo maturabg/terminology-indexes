@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-12-17T23:54:57+00:00",
-  "release_tag": "index-20261217.2",
-  "index_sha256": "6d5ec52dae04ae4ac4b48e3bbc040af7fe74da32a6a89fd0048985e0d0730be7",
+  "built_at": "2026-12-19T00:11:14+00:00",
+  "release_tag": "index-20261219",
+  "index_sha256": "5dbb0958f8c0a726278d7f92335193bfb9fb7bc775ff452e8a28c05042bb5ec2",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-12-17T23:54:19+00:00",
+      "checked_at": "2026-12-18T23:54:37+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -146,7 +146,7 @@
       "raw_sha256": "f84703b25c29a577216aa569bc07b1722d224fbc5fad2cd0f94005000d1caabb",
       "row_count": 9884,
       "license": "open",
-      "checked_at": "2026-12-17T23:54:33+00:00",
+      "checked_at": "2026-12-18T23:54:38+00:00",
       "outcome": "unchanged"
     },
     "unicode_glossary": {
@@ -159,22 +159,22 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-12-17+1ae5e3e959fe",
-      "fetched_at": "2026-12-17T23:54:20+00:00",
-      "raw_sha256": "c35ee480ecfb65c9abadd10949a6768d9add5873fb9a766945f195ea102e7d5a",
-      "row_count": 8422,
+      "snapshot_version": "2026-12-18+294439c3bb4d",
+      "fetched_at": "2026-12-18T23:54:40+00:00",
+      "raw_sha256": "31930ebb87fdec5042ad2b54903f9e92cf80fb328d25e09d52ee8a803de2355c",
+      "row_count": 8424,
       "license": "cc_by",
-      "checked_at": "2026-12-17T23:54:15+00:00",
+      "checked_at": "2026-12-18T23:54:35+00:00",
       "outcome": "built"
     },
     "wiktionary": {
-      "snapshot_version": "5d4d30181870",
-      "fetched_at": "2026-12-05T02:56:02+00:00",
-      "raw_sha256": "5d4d3018187050f93fda8d21ac49a6817a41b6e3f1bc9db4a63b564eec23ba2a",
-      "row_count": 911647,
+      "snapshot_version": "fc44347aac5d",
+      "fetched_at": "2026-12-19T00:10:44+00:00",
+      "raw_sha256": "fc44347aac5d24e77b6687df83ee5bbd9184df7cac0b4e1c35c95c95432ed560",
+      "row_count": 913365,
       "license": "cc_by_sa",
-      "checked_at": "2026-12-05T02:40:39+00:00",
-      "outcome": "not_due"
+      "checked_at": "2026-12-18T23:54:34+00:00",
+      "outcome": "built"
     }
   }
 }

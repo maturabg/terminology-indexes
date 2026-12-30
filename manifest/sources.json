@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2026-12-28T00:18:44+00:00",
-  "release_tag": "index-20261228",
-  "index_sha256": "45c40fb2f5df796d70669bbeb5d8b879c20ef0afa84e170fafb08f239a33b57b",
+  "built_at": "2026-12-30T01:38:51+00:00",
+  "release_tag": "index-20261230",
+  "index_sha256": "1ec575e4229f7b0895ef1161e98cd56780da8a5408dd302ee7b7dde6381679b6",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-11-23+ef3c8182bbbc",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2026-12-29T03:14:45+00:00",
+      "checked_at": "2026-12-30T01:38:22+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -141,13 +141,13 @@
       "outcome": "not_due"
     },
     "rfc_editor": {
-      "snapshot_version": "RFC10107+588dc370e4a6",
-      "fetched_at": "2026-12-25T00:47:46+00:00",
-      "raw_sha256": "588dc370e4a6eed5cefd55b764db771e249d5f82ab000504ee8dcccf84ad70cb",
+      "snapshot_version": "RFC10107+515a0d3c9824",
+      "fetched_at": "2026-12-30T01:38:29+00:00",
+      "raw_sha256": "515a0d3c98246cdfe7b31289bb0f6c74496b969c02aa856f9dd59bdb5509100e",
       "row_count": 9886,
       "license": "open",
-      "checked_at": "2026-12-29T03:14:34+00:00",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-30T01:38:28+00:00",
+      "outcome": "built"
     },
     "unicode_glossary": {
       "snapshot_version": "42a7c5ee230a",
@@ -159,13 +159,13 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-12-27+655ccb5f0106",
-      "fetched_at": "2026-12-28T00:18:22+00:00",
-      "raw_sha256": "53098110985a5d9b2879a72f8ff700e55d45377320627b07bc06b97ff1901f7e",
+      "snapshot_version": "2026-12-30+c4ec237dfaf6",
+      "fetched_at": "2026-12-30T01:38:25+00:00",
+      "raw_sha256": "7ebe927f915f5a795442785f38515738b6b95e6aaf48549fc50247651d834257",
       "row_count": 8429,
       "license": "cc_by",
-      "checked_at": "2026-12-29T03:14:49+00:00",
-      "outcome": "unchanged"
+      "checked_at": "2026-12-30T01:38:21+00:00",
+      "outcome": "built"
     },
     "wiktionary": {
       "snapshot_version": "fc44347aac5d",

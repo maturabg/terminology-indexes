@@ -1,9 +1,9 @@
 {
   "schema_version": "1",
   "norm_version": "1",
-  "built_at": "2027-01-01T01:41:20+00:00",
-  "release_tag": "index-20270101",
-  "index_sha256": "fdf55103e163082450e71b1032b1546ff9b080645283646ace0af36177891e2a",
+  "built_at": "2027-01-02T01:58:33+00:00",
+  "release_tag": "index-20270102",
+  "index_sha256": "02d39a3291f9eaac804c820f3a994e6648d1d38e48d008e5755bc6862f1083b8",
   "sources": {
     "cncf_glossary": {
       "snapshot_version": "2026-12-28+9b2f5edf2d82",
@@ -92,7 +92,7 @@
       "raw_sha256": "bc2a9dc2eb325d195cf3160d2eeddce81d2847256a7ef85f0afd74e5f882bf4a",
       "row_count": 9149,
       "license": "public_domain",
-      "checked_at": "2027-01-01T01:40:38+00:00",
+      "checked_at": "2027-01-02T01:42:24+00:00",
       "outcome": "unchanged"
     },
     "nist_dads": {
@@ -146,8 +146,8 @@
       "raw_sha256": "d62ee0eb3a0c11442ab45f6ca291ed3c786defe0b7b9e8fb42e7edf3924b5626",
       "row_count": 9888,
       "license": "open",
-      "checked_at": "2027-01-01T01:40:57+00:00",
-      "outcome": "built"
+      "checked_at": "2027-01-02T01:42:06+00:00",
+      "outcome": "unchanged"
     },
     "unicode_glossary": {
       "snapshot_version": "42a7c5ee230a",
@@ -159,22 +159,22 @@
       "outcome": "not_due"
     },
     "webref": {
-      "snapshot_version": "2026-12-31+ff56781e445f",
-      "fetched_at": "2026-12-31T01:20:15+00:00",
-      "raw_sha256": "1393b8690bb970cf0b8c4ac00f42ab281cff638244b4e3c2a8e750a5b4266455",
+      "snapshot_version": "2027-01-02+6f47fe3d21c0",
+      "fetched_at": "2027-01-02T01:42:13+00:00",
+      "raw_sha256": "70d0a3f5268eae303458e217477ed9c4936e196c034071e7cdfdf7bc264a7da1",
       "row_count": 8429,
       "license": "cc_by",
-      "checked_at": "2027-01-01T01:40:54+00:00",
-      "outcome": "unchanged"
+      "checked_at": "2027-01-02T01:42:07+00:00",
+      "outcome": "built"
     },
     "wiktionary": {
-      "snapshot_version": "fc44347aac5d",
-      "fetched_at": "2026-12-19T00:10:44+00:00",
-      "raw_sha256": "fc44347aac5d24e77b6687df83ee5bbd9184df7cac0b4e1c35c95c95432ed560",
-      "row_count": 913365,
+      "snapshot_version": "9528bbc34b4c",
+      "fetched_at": "2027-01-02T01:57:42+00:00",
+      "raw_sha256": "9528bbc34b4c063ebef16c75eff9ae8b88c387e4942e019924672c14f1350f9e",
+      "row_count": 914697,
       "license": "cc_by_sa",
-      "checked_at": "2026-12-18T23:54:34+00:00",
-      "outcome": "not_due"
+      "checked_at": "2027-01-02T01:42:06+00:00",
+      "outcome": "built"
     }
   }
 }
